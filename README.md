@@ -9,4 +9,4 @@ pls let me know if i say smth stupid i grew up pretty lonely despite being an ex
 
 
 
-beware i can get paranoid out of nowhere of from specific things 
+beware i can get paranoid out of nowhere / from specific things 
